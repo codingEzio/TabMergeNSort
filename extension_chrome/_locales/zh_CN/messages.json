@@ -1,56 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "合并标签页，或按网址或标题排列当前窗口或所有窗口。"
+  "productDescription": {
+    "message": "排序标签页，合并浏览器常规窗口。"
   },
-  "sortBy": { "message": "排序依据" },
-  "url": { "message": "网址" },
-  "title": { "message": "标题" },
-  "merge": { "message": "合并" },
-  "sort": { "message": "排序" },
-  "sortAll": { "message": "全部排序" },
-  "both": { "message": "合并并排序" },
-  "working": { "message": "正在处理…" },
-  "mergeNothing": { "message": "没有可合并的标签页。" },
-  "mergeDone": {
-    "message": "已合并的标签页：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "操作"
   },
-  "sortDone": {
-    "message": "已按 $SORT$ 排序的标签页：$COUNT$。",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "排序"
   },
-  "sortAllDone": {
-    "message": "已按 $SORT$ 排序 $WINDOWS$ 个窗口中的 $COUNT$ 个标签页。",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "合并"
   },
-  "bothDone": {
-    "message": "已合并：$MERGED$；已按 $SORT$ 排序：$SORTED$。",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "合并并排序"
   },
-  "closedDuringOperation": {
-    "message": "操作期间关闭的标签页：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "窗口范围"
   },
-  "errorWindow": { "message": "当前窗口不可用。" },
-  "errorWindowType": { "message": "请在普通浏览器窗口中使用此操作。" },
-  "errorOrder": { "message": "窗口顺序与预期不符；未再更改其他标签页。" },
-  "errorUnsupported": { "message": "此浏览器不支持移动标签页，无法合并或排序。" },
-  "errorAction": { "message": "未知操作。" },
-  "errorRuntime": { "message": "扩展程序后台未响应。" },
-  "sortReadFailed": { "message": "无法读取已保存的排序方式；当前选择网址。" },
-  "savingSort": { "message": "正在保存排序方式…" },
-  "sortSaved": { "message": "排序方式已保存。" },
-  "sortSaveFailed": { "message": "无法保存排序方式。" }
+  "current": {
+    "message": "当前窗口"
+  },
+  "all": {
+    "message": "全部常规窗口"
+  },
+  "sortBy": {
+    "message": "排序依据"
+  },
+  "url": {
+    "message": "网址"
+  },
+  "title": {
+    "message": "标题"
+  },
+  "sortCurrent": {
+    "message": "排序当前窗口"
+  },
+  "sortAll": {
+    "message": "排序全部窗口"
+  },
+  "mergeCurrent": {
+    "message": "合并到当前窗口"
+  },
+  "planCurrent": {
+    "message": "排序当前窗口的 {0} 个标签页，置顶标签在前。"
+  },
+  "planAll": {
+    "message": "分别排序 {0} 个常规窗口。"
+  },
+  "planMerge": {
+    "message": "将 {0} 个标签页移到当前窗口。"
+  },
+  "planBoth": {
+    "message": "将 {0} 个标签页移到当前窗口并排序。"
+  },
+  "nothingToMerge": {
+    "message": "没有其他可合并的常规窗口。"
+  },
+  "regularOnly": {
+    "message": "请在常规浏览器窗口打开 My Tabs。"
+  },
+  "working": {
+    "message": "正在整理标签页…"
+  },
+  "sortedAll": {
+    "message": "已分别排序 {0} 个窗口。"
+  },
+  "sorted": {
+    "message": "已排序 {0} 个标签页。"
+  },
+  "merged": {
+    "message": "已合并 {0} 个标签页。"
+  },
+  "mergedSorted": {
+    "message": "已移入 {0} 个，排序 {1} 个标签页。"
+  },
+  "missing": {
+    "message": "操作中已关闭 {0} 个标签页。"
+  },
+  "preferenceError": {
+    "message": "排序偏好保存失败。"
+  },
+  "operationError": {
+    "message": "浏览器未确认结果。请检查标签页后重试。"
+  },
+  "loadError": {
+    "message": "无法读取浏览器窗口或设置。请重开弹窗。"
+  }
 }

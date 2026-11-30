@@ -1,64 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "Merge tabs or sort the current window or every window by URL or title."
+  "productDescription": {
+    "message": "Sort your tabs and merge regular browser windows."
   },
-  "sortBy": { "message": "Sort by" },
-  "url": { "message": "URL" },
-  "title": { "message": "Title" },
-  "merge": { "message": "Merge" },
-  "sort": { "message": "Sort" },
-  "sortAll": { "message": "Sort All" },
-  "both": { "message": "Merge + Sort" },
-  "working": { "message": "Working…" },
-  "mergeNothing": { "message": "Nothing to merge." },
-  "mergeDone": {
-    "message": "Merged tabs: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "Operation"
   },
-  "sortDone": {
-    "message": "Sorted by $SORT$: $COUNT$.",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "Sort"
   },
-  "sortAllDone": {
-    "message": "Sorted $COUNT$ tabs across $WINDOWS$ windows by $SORT$.",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "Merge"
   },
-  "bothDone": {
-    "message": "Merged: $MERGED$; sorted by $SORT$: $SORTED$.",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "Merge and sort"
   },
-  "closedDuringOperation": {
-    "message": "Tabs closed during the operation: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "Window scope"
   },
-  "errorWindow": { "message": "The current window is unavailable." },
-  "errorWindowType": {
-    "message": "Open this action from a normal browser window."
+  "current": {
+    "message": "Current window"
   },
-  "errorOrder": {
-    "message": "The window order did not match the plan. Nothing else was changed."
+  "all": {
+    "message": "All regular windows"
   },
-  "errorUnsupported": { "message": "This browser cannot move tabs. Merge and sort are unavailable." },
-  "errorAction": { "message": "Unknown action." },
-  "errorRuntime": {
-    "message": "The extension background worker did not answer."
+  "sortBy": {
+    "message": "Sort by"
   },
-  "sortReadFailed": {
-    "message": "Saved sort choice could not be read. URL is selected."
+  "url": {
+    "message": "URL"
   },
-  "savingSort": { "message": "Saving sort choice…" },
-  "sortSaved": { "message": "Sort choice saved." },
-  "sortSaveFailed": { "message": "Sort choice could not be saved." }
+  "title": {
+    "message": "Title"
+  },
+  "sortCurrent": {
+    "message": "Sort current window"
+  },
+  "sortAll": {
+    "message": "Sort all windows"
+  },
+  "mergeCurrent": {
+    "message": "Merge into this window"
+  },
+  "planCurrent": {
+    "message": "Sort {0} tabs. Pinned tabs stay first."
+  },
+  "planAll": {
+    "message": "Sort {0} regular windows separately."
+  },
+  "planMerge": {
+    "message": "Move {0} tabs into the current window."
+  },
+  "planBoth": {
+    "message": "Move {0} tabs here and sort this window."
+  },
+  "nothingToMerge": {
+    "message": "No other regular windows with tabs to merge."
+  },
+  "regularOnly": {
+    "message": "Open My Tabs in a regular browser window."
+  },
+  "working": {
+    "message": "Organizing tabs…"
+  },
+  "sortedAll": {
+    "message": "Sorted {0} windows separately."
+  },
+  "sorted": {
+    "message": "Sorted {0} tabs."
+  },
+  "merged": {
+    "message": "Merged {0} tabs."
+  },
+  "mergedSorted": {
+    "message": "Moved {0} and sorted {1} tabs."
+  },
+  "missing": {
+    "message": "Closed during operation: {0}."
+  },
+  "preferenceError": {
+    "message": "The sort preference could not be saved."
+  },
+  "operationError": {
+    "message": "The browser did not confirm the result. Check the tabs before retrying."
+  },
+  "loadError": {
+    "message": "Could not read browser windows or settings. Reopen to retry."
+  }
 }

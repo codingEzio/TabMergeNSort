@@ -1,64 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "탭을 모으거나 현재 창 또는 모든 창을 URL 또는 제목순으로 정렬합니다."
+  "productDescription": {
+    "message": "탭을 정렬하고 일반 창을 합칩니다."
   },
-  "sortBy": { "message": "정렬 기준" },
-  "url": { "message": "URL" },
-  "title": { "message": "제목" },
-  "merge": { "message": "모으기" },
-  "sort": { "message": "정렬" },
-  "sortAll": { "message": "모두 정렬" },
-  "both": { "message": "모으고 정렬" },
-  "working": { "message": "처리 중…" },
-  "mergeNothing": { "message": "모을 탭이 없습니다." },
-  "mergeDone": {
-    "message": "모은 탭: $COUNT$개.",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "작업"
   },
-  "sortDone": {
-    "message": "$SORT$순으로 정렬한 탭: $COUNT$개.",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "정렬"
   },
-  "sortAllDone": {
-    "message": "$WINDOWS$개 창의 탭 $COUNT$개를 $SORT$ 기준으로 정렬했습니다.",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "합치기"
   },
-  "bothDone": {
-    "message": "모은 탭: $MERGED$개, $SORT$순으로 정렬한 탭: $SORTED$개.",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "합치고 정렬"
   },
-  "closedDuringOperation": {
-    "message": "작업 중 닫힌 탭: $COUNT$개.",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "창 범위"
   },
-  "errorWindow": { "message": "현재 창을 사용할 수 없습니다." },
-  "errorWindowType": {
-    "message": "일반 브라우저 창에서 이 작업을 실행하세요."
+  "current": {
+    "message": "현재 창"
   },
-  "errorOrder": {
-    "message": "창의 순서가 계획과 다릅니다. 다른 탭은 변경하지 않았습니다."
+  "all": {
+    "message": "모든 일반 창"
   },
-  "errorUnsupported": { "message": "이 브라우저는 탭 이동을 지원하지 않습니다. 탭 병합과 정렬을 사용할 수 없습니다." },
-  "errorAction": { "message": "알 수 없는 작업입니다." },
-  "errorRuntime": {
-    "message": "확장 프로그램 백그라운드가 응답하지 않습니다."
+  "sortBy": {
+    "message": "정렬 기준"
   },
-  "sortReadFailed": {
-    "message": "저장한 정렬 기준을 읽지 못했습니다. URL을 선택했습니다."
+  "url": {
+    "message": "URL"
   },
-  "savingSort": { "message": "정렬 기준 저장 중…" },
-  "sortSaved": { "message": "정렬 기준을 저장했습니다." },
-  "sortSaveFailed": { "message": "정렬 기준을 저장하지 못했습니다." }
+  "title": {
+    "message": "제목"
+  },
+  "sortCurrent": {
+    "message": "현재 창 정렬"
+  },
+  "sortAll": {
+    "message": "모든 창 정렬"
+  },
+  "mergeCurrent": {
+    "message": "현재 창으로 합치기"
+  },
+  "planCurrent": {
+    "message": "탭 {0}개를 정렬합니다. 고정 탭은 앞에 둡니다."
+  },
+  "planAll": {
+    "message": "일반 창 {0}개를 각각 정렬합니다."
+  },
+  "planMerge": {
+    "message": "탭 {0}개를 현재 창으로 옮깁니다."
+  },
+  "planBoth": {
+    "message": "탭 {0}개를 옮기고 현재 창을 정렬합니다."
+  },
+  "nothingToMerge": {
+    "message": "합칠 다른 일반 창이 없습니다."
+  },
+  "regularOnly": {
+    "message": "일반 브라우저 창에서 My Tabs를 여세요."
+  },
+  "working": {
+    "message": "탭을 정리하는 중…"
+  },
+  "sortedAll": {
+    "message": "창 {0}개를 각각 정렬했습니다."
+  },
+  "sorted": {
+    "message": "탭 {0}개를 정렬했습니다."
+  },
+  "merged": {
+    "message": "탭 {0}개를 합쳤습니다."
+  },
+  "mergedSorted": {
+    "message": "탭 {0}개를 옮기고 {1}개를 정렬했습니다."
+  },
+  "missing": {
+    "message": "작업 중 닫힌 탭: {0}개."
+  },
+  "preferenceError": {
+    "message": "정렬 설정을 저장하지 못했습니다."
+  },
+  "operationError": {
+    "message": "결과를 확인하지 못했습니다. 탭을 확인한 후 다시 시도하세요."
+  },
+  "loadError": {
+    "message": "창 또는 설정을 읽지 못했습니다. 팝업을 다시 여세요."
+  }
 }

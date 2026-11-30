@@ -1,56 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "合併分頁，或依網址或標題排序目前視窗或所有視窗。"
+  "productDescription": {
+    "message": "排序分頁，合併瀏覽器一般視窗。"
   },
-  "sortBy": { "message": "排序方式" },
-  "url": { "message": "網址" },
-  "title": { "message": "標題" },
-  "merge": { "message": "合併" },
-  "sort": { "message": "排序" },
-  "sortAll": { "message": "全部排序" },
-  "both": { "message": "合併並排序" },
-  "working": { "message": "處理中…" },
-  "mergeNothing": { "message": "沒有可合併的分頁。" },
-  "mergeDone": {
-    "message": "已合併分頁：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "操作"
   },
-  "sortDone": {
-    "message": "已依 $SORT$ 排序分頁：$COUNT$。",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "排序"
   },
-  "sortAllDone": {
-    "message": "已依 $SORT$ 排序 $WINDOWS$ 個視窗中的 $COUNT$ 個分頁。",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "合併"
   },
-  "bothDone": {
-    "message": "已合併：$MERGED$；已依 $SORT$ 排序：$SORTED$。",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "合併並排序"
   },
-  "closedDuringOperation": {
-    "message": "操作期間關閉的分頁：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "視窗範圍"
   },
-  "errorWindow": { "message": "目前視窗無法使用。" },
-  "errorWindowType": { "message": "請在一般瀏覽器視窗中使用此操作。" },
-  "errorOrder": { "message": "視窗順序與預定結果不同；未再變更其他分頁。" },
-  "errorUnsupported": { "message": "此瀏覽器不支援移動分頁，無法合併或排序。" },
-  "errorAction": { "message": "未知的操作。" },
-  "errorRuntime": { "message": "擴充功能背景工作沒有回應。" },
-  "sortReadFailed": { "message": "無法讀取已儲存的排序方式；目前選用網址。" },
-  "savingSort": { "message": "正在儲存排序方式…" },
-  "sortSaved": { "message": "排序方式已儲存。" },
-  "sortSaveFailed": { "message": "無法儲存排序方式。" }
+  "current": {
+    "message": "目前視窗"
+  },
+  "all": {
+    "message": "所有一般視窗"
+  },
+  "sortBy": {
+    "message": "排序依據"
+  },
+  "url": {
+    "message": "網址"
+  },
+  "title": {
+    "message": "標題"
+  },
+  "sortCurrent": {
+    "message": "排序目前視窗"
+  },
+  "sortAll": {
+    "message": "排序所有視窗"
+  },
+  "mergeCurrent": {
+    "message": "合併至目前視窗"
+  },
+  "planCurrent": {
+    "message": "排序目前視窗的 {0} 個分頁，釘選分頁置前。"
+  },
+  "planAll": {
+    "message": "分別排序 {0} 個一般視窗。"
+  },
+  "planMerge": {
+    "message": "將 {0} 個分頁移至目前視窗。"
+  },
+  "planBoth": {
+    "message": "將 {0} 個分頁移至目前視窗並排序。"
+  },
+  "nothingToMerge": {
+    "message": "沒有其他可合併的一般視窗。"
+  },
+  "regularOnly": {
+    "message": "請在一般瀏覽器視窗開啟 My Tabs。"
+  },
+  "working": {
+    "message": "正在整理分頁…"
+  },
+  "sortedAll": {
+    "message": "已分別排序 {0} 個視窗。"
+  },
+  "sorted": {
+    "message": "已排序 {0} 個分頁。"
+  },
+  "merged": {
+    "message": "已合併 {0} 個分頁。"
+  },
+  "mergedSorted": {
+    "message": "已移入 {0} 個，排序 {1} 個分頁。"
+  },
+  "missing": {
+    "message": "操作期間已關閉 {0} 個分頁。"
+  },
+  "preferenceError": {
+    "message": "排序偏好儲存失敗。"
+  },
+  "operationError": {
+    "message": "瀏覽器未確認結果。請檢查分頁後重試。"
+  },
+  "loadError": {
+    "message": "無法讀取瀏覽器視窗或設定。請重新開啟彈出視窗。"
+  }
 }

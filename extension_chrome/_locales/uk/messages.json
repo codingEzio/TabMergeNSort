@@ -1,62 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "Об’єднуйте вкладки або сортуйте поточне чи всі вікна за URL або назвою."
+  "productDescription": {
+    "message": "Сортування вкладок і об’єднання звичайних вікон."
   },
-  "sortBy": { "message": "Сортувати за" },
-  "url": { "message": "URL" },
-  "title": { "message": "Назва" },
-  "merge": { "message": "Об’єднати" },
-  "sort": { "message": "Сортувати" },
-  "sortAll": { "message": "Сортувати всі" },
-  "both": { "message": "Об’єднати й сортувати" },
-  "working": { "message": "Виконується…" },
-  "mergeNothing": { "message": "Немає вкладок для об’єднання." },
-  "mergeDone": {
-    "message": "Об’єднано вкладок: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "Дія"
   },
-  "sortDone": {
-    "message": "Відсортовано за $SORT$: $COUNT$.",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "Сортувати"
   },
-  "sortAllDone": {
-    "message": "Відсортовано вкладок: $COUNT$ у вікнах: $WINDOWS$ за $SORT$.",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "Об’єднати"
   },
-  "bothDone": {
-    "message": "Об’єднано: $MERGED$; відсортовано за $SORT$: $SORTED$.",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "Об’єднати й сортувати"
   },
-  "closedDuringOperation": {
-    "message": "Вкладок закрито під час операції: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "Вибір вікон"
   },
-  "errorWindow": { "message": "Поточне вікно недоступне." },
-  "errorWindowType": {
-    "message": "Відкрийте звичайне вікно браузера, щоб виконати цю дію."
+  "current": {
+    "message": "Поточне вікно"
   },
-  "errorOrder": {
-    "message": "Порядок вікна не збігся з планом. Інші вкладки не змінено."
+  "all": {
+    "message": "Усі звичайні вікна"
   },
-  "errorUnsupported": { "message": "Цей браузер не підтримує переміщення вкладок. Об’єднання та сортування недоступні." },
-  "errorAction": { "message": "Невідома дія." },
-  "errorRuntime": { "message": "Фонова служба розширення не відповіла." },
-  "sortReadFailed": {
-    "message": "Не вдалося прочитати збережений порядок. Вибрано URL."
+  "sortBy": {
+    "message": "Критерій сортування"
   },
-  "savingSort": { "message": "Збереження порядку…" },
-  "sortSaved": { "message": "Порядок збережено." },
-  "sortSaveFailed": { "message": "Не вдалося зберегти порядок." }
+  "url": {
+    "message": "URL"
+  },
+  "title": {
+    "message": "Заголовок"
+  },
+  "sortCurrent": {
+    "message": "Сортувати поточне вікно"
+  },
+  "sortAll": {
+    "message": "Сортувати всі вікна"
+  },
+  "mergeCurrent": {
+    "message": "Об’єднати в цьому вікні"
+  },
+  "planCurrent": {
+    "message": "Вкладок для сортування: {0}. Закріплені залишаться першими."
+  },
+  "planAll": {
+    "message": "Звичайних вікон для окремого сортування: {0}."
+  },
+  "planMerge": {
+    "message": "Вкладок для перенесення в поточне вікно: {0}."
+  },
+  "planBoth": {
+    "message": "Перенести вкладки ({0}) та відсортувати поточне вікно."
+  },
+  "nothingToMerge": {
+    "message": "Немає інших звичайних вікон для об’єднання."
+  },
+  "regularOnly": {
+    "message": "Відкрийте My Tabs у звичайному вікні."
+  },
+  "working": {
+    "message": "Упорядкування вкладок…"
+  },
+  "sortedAll": {
+    "message": "Відсортовано вікон окремо: {0}."
+  },
+  "sorted": {
+    "message": "Відсортовано вкладок: {0}."
+  },
+  "merged": {
+    "message": "Об’єднано вкладок: {0}."
+  },
+  "mergedSorted": {
+    "message": "Переміщено вкладок: {0}, відсортовано: {1}."
+  },
+  "missing": {
+    "message": "Закрито вкладок під час операції: {0}."
+  },
+  "preferenceError": {
+    "message": "Не вдалося зберегти налаштування сортування."
+  },
+  "operationError": {
+    "message": "Браузер не підтвердив результат. Перевірте вкладки перед повтором."
+  },
+  "loadError": {
+    "message": "Не вдалося прочитати вікна або налаштування. Відкрийте меню знову."
+  }
 }

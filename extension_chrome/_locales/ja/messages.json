@@ -1,64 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "タブをまとめるか、現在またはすべてのウィンドウを URL またはタイトルで並べ替えます。"
+  "productDescription": {
+    "message": "タブを並べ替え、通常ウィンドウをまとめます。"
   },
-  "sortBy": { "message": "並べ替え基準" },
-  "url": { "message": "URL" },
-  "title": { "message": "タイトル" },
-  "merge": { "message": "まとめる" },
-  "sort": { "message": "並べ替え" },
-  "sortAll": { "message": "すべて並べ替え" },
-  "both": { "message": "まとめて並べ替え" },
-  "working": { "message": "処理中…" },
-  "mergeNothing": { "message": "まとめるタブはありません。" },
-  "mergeDone": {
-    "message": "まとめたタブ数：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "操作"
   },
-  "sortDone": {
-    "message": "$SORT$ 順に並べ替えたタブ数：$COUNT$。",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "並べ替え"
   },
-  "sortAllDone": {
-    "message": "$WINDOWS$ 個のウィンドウの $COUNT$ 個のタブを $SORT$ で並べ替えました。",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "結合"
   },
-  "bothDone": {
-    "message": "$MERGED$ 個のタブをまとめ、$SORT$ 順に $SORTED$ 個を並べ替えました。",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "結合して並べ替え"
   },
-  "closedDuringOperation": {
-    "message": "操作中に閉じたタブ数：$COUNT$。",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "ウィンドウ範囲"
   },
-  "errorWindow": { "message": "現在のウィンドウを利用できません。" },
-  "errorWindowType": {
-    "message": "通常のブラウザーウィンドウでこの操作を実行してください。"
+  "current": {
+    "message": "現在のウィンドウ"
   },
-  "errorOrder": {
-    "message": "ウィンドウの順序が予定と一致しません。他の変更は行いませんでした。"
+  "all": {
+    "message": "すべての通常ウィンドウ"
   },
-  "errorUnsupported": { "message": "このブラウザーはタブの移動に対応していません。結合と並べ替えは利用できません。" },
-  "errorAction": { "message": "不明な操作です。" },
-  "errorRuntime": {
-    "message": "拡張機能のバックグラウンドから応答がありません。"
+  "sortBy": {
+    "message": "並べ替えの基準"
   },
-  "sortReadFailed": {
-    "message": "保存した並べ替え基準を読み込めません。URL を選択しました。"
+  "url": {
+    "message": "URL"
   },
-  "savingSort": { "message": "並べ替え基準を保存中…" },
-  "sortSaved": { "message": "並べ替え基準を保存しました。" },
-  "sortSaveFailed": { "message": "並べ替え基準を保存できませんでした。" }
+  "title": {
+    "message": "タイトル"
+  },
+  "sortCurrent": {
+    "message": "現在のウィンドウを並べ替え"
+  },
+  "sortAll": {
+    "message": "すべてのウィンドウを並べ替え"
+  },
+  "mergeCurrent": {
+    "message": "現在のウィンドウに結合"
+  },
+  "planCurrent": {
+    "message": "{0} 件のタブを並べ替えます。固定タブは先頭です。"
+  },
+  "planAll": {
+    "message": "{0} 個の通常ウィンドウを個別に並べ替えます。"
+  },
+  "planMerge": {
+    "message": "{0} 件のタブを現在のウィンドウへ移動します。"
+  },
+  "planBoth": {
+    "message": "{0} 件のタブを移動して、このウィンドウを並べ替えます。"
+  },
+  "nothingToMerge": {
+    "message": "結合できる通常ウィンドウがありません。"
+  },
+  "regularOnly": {
+    "message": "通常のブラウザーウィンドウで My Tabs を開いてください。"
+  },
+  "working": {
+    "message": "タブを整理中…"
+  },
+  "sortedAll": {
+    "message": "{0} 個のウィンドウを個別に並べ替えました。"
+  },
+  "sorted": {
+    "message": "{0} 件のタブを並べ替えました。"
+  },
+  "merged": {
+    "message": "{0} 件のタブをまとめました。"
+  },
+  "mergedSorted": {
+    "message": "{0} 件を移動し、{1} 件のタブを並べ替えました。"
+  },
+  "missing": {
+    "message": "操作中に閉じられたタブ: {0} 件。"
+  },
+  "preferenceError": {
+    "message": "並べ替え設定を保存できません。"
+  },
+  "operationError": {
+    "message": "結果を確認できません。タブを確認して再試行してください。"
+  },
+  "loadError": {
+    "message": "ウィンドウまたは設定を取得できません。開き直してください。"
+  }
 }

@@ -1,64 +1,89 @@
 {
-  "extName": { "message": "Tab Merge N Sort" },
-  "extDescription": {
-    "message": "Combina pestañas u ordena la ventana actual o todas las ventanas por URL o título."
+  "productDescription": {
+    "message": "Ordena pestañas y une ventanas normales."
   },
-  "sortBy": { "message": "Ordenar por" },
-  "url": { "message": "URL" },
-  "title": { "message": "Título" },
-  "merge": { "message": "Combinar" },
-  "sort": { "message": "Ordenar" },
-  "sortAll": { "message": "Ordenar todo" },
-  "both": { "message": "Combinar y ordenar" },
-  "working": { "message": "Procesando…" },
-  "mergeNothing": { "message": "No hay pestañas para combinar." },
-  "mergeDone": {
-    "message": "Pestañas combinadas: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "operation": {
+    "message": "Operación"
   },
-  "sortDone": {
-    "message": "Ordenadas por $SORT$: $COUNT$.",
-    "placeholders": {
-      "sort": { "content": "$2" },
-      "count": { "content": "$1" }
-    }
+  "sort": {
+    "message": "Ordenar"
   },
-  "sortAllDone": {
-    "message": "Se ordenaron $COUNT$ pestañas en $WINDOWS$ ventanas por $SORT$.",
-    "placeholders": {
-      "count": { "content": "$1" },
-      "windows": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "merge": {
+    "message": "Combinar"
   },
-  "bothDone": {
-    "message": "Combinadas: $MERGED$; ordenadas por $SORT$: $SORTED$.",
-    "placeholders": {
-      "merged": { "content": "$1" },
-      "sorted": { "content": "$2" },
-      "sort": { "content": "$3" }
-    }
+  "both": {
+    "message": "Combinar y ordenar"
   },
-  "closedDuringOperation": {
-    "message": "Pestañas cerradas durante la operación: $COUNT$.",
-    "placeholders": { "count": { "content": "$1" } }
+  "scope": {
+    "message": "Ventanas"
   },
-  "errorWindow": { "message": "La ventana actual no está disponible." },
-  "errorWindowType": {
-    "message": "Abre esta acción en una ventana normal del navegador."
+  "current": {
+    "message": "Ventana actual"
   },
-  "errorOrder": {
-    "message": "El orden de la ventana no coincide con el previsto. No se cambiaron más pestañas."
+  "all": {
+    "message": "Todas las ventanas normales"
   },
-  "errorUnsupported": { "message": "Este navegador no permite mover pestañas. No se pueden combinar ni ordenar." },
-  "errorAction": { "message": "Acción desconocida." },
-  "errorRuntime": {
-    "message": "El servicio de fondo de la extensión no respondió."
+  "sortBy": {
+    "message": "Ordenar por"
   },
-  "sortReadFailed": {
-    "message": "No se pudo leer el orden guardado. Se seleccionó URL."
+  "url": {
+    "message": "URL"
   },
-  "savingSort": { "message": "Guardando el orden…" },
-  "sortSaved": { "message": "Orden guardado." },
-  "sortSaveFailed": { "message": "No se pudo guardar el orden." }
+  "title": {
+    "message": "Título"
+  },
+  "sortCurrent": {
+    "message": "Ordenar ventana actual"
+  },
+  "sortAll": {
+    "message": "Ordenar todas las ventanas"
+  },
+  "mergeCurrent": {
+    "message": "Combinar en esta ventana"
+  },
+  "planCurrent": {
+    "message": "Ordenar {0} pestañas. Las fijadas quedan primero."
+  },
+  "planAll": {
+    "message": "Ordenar {0} ventanas normales por separado."
+  },
+  "planMerge": {
+    "message": "Mover {0} pestañas a la ventana actual."
+  },
+  "planBoth": {
+    "message": "Mover {0} pestañas aquí y ordenar la ventana."
+  },
+  "nothingToMerge": {
+    "message": "No hay otras ventanas normales para combinar."
+  },
+  "regularOnly": {
+    "message": "Abre My Tabs en una ventana normal."
+  },
+  "working": {
+    "message": "Organizando pestañas…"
+  },
+  "sortedAll": {
+    "message": "Ventanas ordenadas por separado: {0}."
+  },
+  "sorted": {
+    "message": "Pestañas ordenadas: {0}."
+  },
+  "merged": {
+    "message": "Pestañas combinadas: {0}."
+  },
+  "mergedSorted": {
+    "message": "Pestañas movidas: {0}; ordenadas: {1}."
+  },
+  "missing": {
+    "message": "Cerradas durante la operación: {0}."
+  },
+  "preferenceError": {
+    "message": "No se pudo guardar la preferencia."
+  },
+  "operationError": {
+    "message": "El navegador no confirmó el resultado. Revisa las pestañas antes de reintentar."
+  },
+  "loadError": {
+    "message": "No se pudieron leer las ventanas o los ajustes. Vuelve a abrir el menú."
+  }
 }
