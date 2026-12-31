@@ -6,6 +6,12 @@ import {
   orderMatches,
   sortableWindowIds,
 } from "./src/policy.js";
+import {
+  autoTransport,
+  createSyncScheduler,
+  detectBrowser,
+  ids as syncIds,
+} from "./src/config-sync.js";
 
 const api = globalThis.chrome;
 const ACTIONS = ["merge", "sort", "sortall", "both"];
@@ -139,4 +145,26 @@ api.runtime.onMessage.addListener((message, sender, reply) => {
     }
   });
   return true;
+});
+
+const configSync = createSyncScheduler(
+  () => ({
+    browser: detectBrowser(),
+    extensionId: syncIds.tabs,
+    storage: api.storage,
+  }),
+  autoTransport(),
+  {
+    onError: (error) => console.warn("My Tabs config sync:", error),
+  },
+);
+api.runtime.onInstalled.addListener(() => configSync.trigger(0));
+api.runtime.onStartup.addListener(() => configSync.trigger(0));
+api.storage.onChanged.addListener((changes, area) => {
+  if (
+    area === "local" && Object.hasOwn(changes, "sortBy") &&
+    !configSync.isRunning()
+  ) {
+    configSync.trigger();
+  }
 });
